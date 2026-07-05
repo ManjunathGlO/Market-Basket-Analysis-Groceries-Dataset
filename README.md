@@ -1,4 +1,8 @@
 
+
+
+<img width="1536" height="1024" alt="ChatGPT Image Jul 5, 2026, 03_35_05 PM" src="https://github.com/user-attachments/assets/f450911b-e5e1-4379-87db-dafa7ede057d" />
+
 # 🛒 Market Basket Analysis using Apriori Algorithm
 
 A Data Mining project that applies the **Apriori Algorithm** to supermarket transaction data to discover frequent itemsets and generate association rules. The project identifies products that are frequently purchased together, enabling retailers to optimize product placement, cross-selling, promotional campaigns, and inventory management.
